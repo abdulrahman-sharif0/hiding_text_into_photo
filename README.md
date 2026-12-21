@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36682693/README.md)
 # AES-256 Image Steganography
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
@@ -41,14 +40,14 @@ Keep all four files in the **same folder** with their **exact original filenames
 
 ```text
 .
-├── person4_app.py           # Main entry point (Interactive Menu & CLI)
+├── MEAN_app.py              # Main entry point (Interactive Menu & CLI)
 ├── ASE_abdulrahman (1).py   # AES-256-CBC encryption & decryption (SHA-256, IV, padding)
 ├── lsb_hide_function.py     # Hides hex-encoded encrypted data inside a PNG image
 ├── LSP_Hide.py              # Extracts hidden data from a stego PNG image
 └── README.md
 ```
 
-> **Important:** Do **not** rename any of the `.py` files (including the space and `(1)` in `ASE_abdulrahman (1).py`). `person4_app.py` loads the other three scripts dynamically using `importlib` by their exact filenames.
+> **Important:** Do **not** rename any of the `.py` files (including the space and `(1)` in `ASE_abdulrahman (1).py`). `MEAN_app.py` loads the other three scripts dynamically using `importlib` by their exact filenames.
 
 ---
 
@@ -71,7 +70,7 @@ You can run the tool either through an **interactive menu** or directly from the
 ### Option 1: Interactive Menu
 
 ```bash
-python person4_app.py
+python MEAN_app.py
 ```
 
 Follow the on-screen menu to encrypt/hide a message or extract/decrypt one.
@@ -81,13 +80,13 @@ Follow the on-screen menu to encrypt/hide a message or extract/decrypt one.
 **Encrypt and hide a message:**
 
 ```bash
-python person4_app.py encode -t "Your secret message" -p "YourPassword" -i input.png -o stego.png
+python MEAN_app.py encode -t "Your secret message" -p "YourPassword" -i input.png -o stego.png
 ```
 
 **Extract and decrypt a message:**
 
 ```bash
-python person4_app.py decode -i stego.png -p "YourPassword"
+python MEAN_app.py decode -i stego.png -p "YourPassword"
 ```
 
 ### CLI Options
@@ -105,4 +104,4 @@ python person4_app.py decode -i stego.png -p "YourPassword"
 
 * **Use PNG images:** Save and share the output image as `.png` without compressing it (lossy formats like JPEG or messaging-app compression will damage the hidden bits).
 * **Remember your password:** The exact same password used during `encode` is required for `decode`.
-* **Built-in orchestration:** No edits to the individual modules are needed—just run `person4_app.py` and it connects the encryption, hiding, and extraction scripts automatically.
+* **Built-in orchestration:** No edits to the individual modules are needed—just run `MEAN_app.py` and it connects the encryption, hiding, and extraction scripts automatically.
